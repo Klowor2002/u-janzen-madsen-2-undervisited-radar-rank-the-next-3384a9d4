@@ -25,9 +25,12 @@ always binds first, but on a hidden week whose few real candidates
 stand far above the field this keeps weak tail picks from diluting
 the score.
 
-Recorded rebuild (2026-12-04): coefficients re-fitted from scratch in
-this recorded session (fit_model.py + coefs.py) and the program
-re-written here, because the competition takes only sealed recordings.
+Recorded rebuild, take 2 (2026-12-04, recording
+01a23fac-305a-75af-913b-a36008627089): coefficients re-fitted from
+scratch in this recorded session (fit_model.py + coefs.py) and the
+program re-written here, because the competition takes only sealed
+recordings. The deterministic re-fit reproduced take 1's coefficients
+byte-for-byte.
 """
 
 import json
