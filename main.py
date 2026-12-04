@@ -24,6 +24,10 @@ SCORE_GAP below the top pick's: on the practice snapshots the cap
 always binds first, but on a hidden week whose few real candidates
 stand far above the field this keeps weak tail picks from diluting
 the score.
+
+Recorded rebuild (2026-12-04): coefficients re-fitted from scratch in
+this recorded session (fit_model.py + coefs.py) and the program
+re-written here, because the competition takes only sealed recordings.
 """
 
 import json
@@ -32,7 +36,7 @@ import os
 import statistics
 
 # Logistic coefficients (raw feature scale) and intercept, fitted on the
-# 12 practice snapshots.
+# 12 practice snapshots (re-fitted in the recorded session, 2026-12-04).
 COEF = [0.548726, 2.004928, 0.579889, 0.156469, 0.020413,
         0.483122, -1.1518, 1.075636, 2.244848, -0.216313]
 INTERCEPT = -8.154697
